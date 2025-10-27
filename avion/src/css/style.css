@@ -1,0 +1,12 @@
+body {
+    background-image: url(" ../../assets/img/top-view.jpg");
+    background-size: cover;
+    display: grid;
+    align-items: center;
+    justify-content: start;
+    height: 100vh;
+}
+
+img {
+    width: 100px;
+}
